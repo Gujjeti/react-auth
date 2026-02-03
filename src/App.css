@@ -1,0 +1,145 @@
+/* Layout */
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  background: var(--nav-bg, #1a1a2e);
+  border-bottom: 1px solid var(--border, #333);
+}
+
+.nav-brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--accent, #646cff);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-user {
+  color: var(--muted, #888);
+  font-size: 0.9rem;
+}
+
+.main {
+  flex: 1;
+  padding: 2rem;
+}
+
+/* Pages */
+.page {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.page.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40vh;
+}
+
+.lead {
+  font-size: 1.15rem;
+  color: var(--muted, #888);
+  margin-bottom: 1.5rem;
+}
+
+/* Auth forms */
+.form-page {
+  max-width: 22rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.auth-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.auth-form input {
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid var(--border, #444);
+  background: var(--input-bg, #2a2a2a);
+  color: inherit;
+  font-size: 1rem;
+}
+
+.auth-form input:focus {
+  outline: 2px solid var(--accent, #646cff);
+  outline-offset: 2px;
+}
+
+.auth-form button {
+  margin-top: 0.5rem;
+  padding: 0.65rem 1rem;
+}
+
+.auth-form button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.form-error {
+  padding: 0.6rem 0.75rem;
+  background: rgba(220, 53, 69, 0.15);
+  color: #dc3545;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.form-footer {
+  margin-top: 1rem;
+  color: var(--muted, #888);
+  font-size: 0.95rem;
+}
+
+.hint {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--muted, #666);
+}
+
+.hint code {
+  background: var(--code-bg, #333);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+}
+
+/* Card */
+.card {
+  margin-top: 1rem;
+  padding: 1.25rem;
+  background: var(--card-bg, #1e1e2e);
+  border-radius: 10px;
+  border: 1px solid var(--border, #333);
+}
+
+.card p {
+  margin: 0.5rem 0;
+}
+
+.card code {
+  font-size: 0.85em;
+  background: var(--code-bg, #333);
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+}
